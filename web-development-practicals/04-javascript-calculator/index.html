@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator - JavaScript Practical</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-card">
+        <h1>Simple Calculator</h1>
+        <p class="subtitle">Enter two numbers and choose an operation</p>
+
+        <div class="input-group">
+            <label for="num1">First Number</label>
+            <input type="number" id="num1" step="any" placeholder="e.g. 25">
+        </div>
+
+        <div class="input-group">
+            <label for="num2">Second Number</label>
+            <input type="number" id="num2" step="any" placeholder="e.g. 5">
+        </div>
+
+        <div class="button-grid">
+            <button type="button" class="btn-op" data-op="add">+ Add</button>
+            <button type="button" class="btn-op" data-op="subtract">&minus; Subtract</button>
+            <button type="button" class="btn-op" data-op="multiply">&times; Multiply</button>
+            <button type="button" class="btn-op" data-op="divide">&divide; Divide</button>
+        </div>
+
+        <button type="button" id="clear-btn" class="btn-clear">Clear</button>
+
+        <div id="result-box" class="result-box" aria-live="polite">
+            <span class="result-label">Result</span>
+            <p id="result-text" class="result-value">&mdash;</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

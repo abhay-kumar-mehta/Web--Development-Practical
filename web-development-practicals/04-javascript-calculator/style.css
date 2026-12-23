@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a5f);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #1e293b;
+}
+
+.calculator-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.calculator-card h1 {
+    font-size: 1.75rem;
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.98rem;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.btn-op {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-op:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-clear {
+    width: 100%;
+    margin-top: 12px;
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.btn-clear:hover {
+    background-color: #cbd5e1;
+}
+
+.result-box {
+    margin-top: 22px;
+    padding: 16px;
+    background-color: #f1f5f9;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+}
+
+.result-box.error {
+    background-color: #fef2f2;
+    border-left-color: #dc2626;
+}
+
+.result-label {
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.result-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+.result-box.error .result-value {
+    color: #b91c1c;
+    font-size: 1rem;
+}

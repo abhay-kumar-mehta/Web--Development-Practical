@@ -1,0 +1,189 @@
+/* Global Reset & Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f5;
+    color: #262626;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+    background-color: #991b1b;
+    color: #ffffff;
+    padding: 36px 0;
+    text-align: center;
+    border-bottom: 4px solid #fecaca;
+}
+
+.site-header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 1.05rem;
+    color: #fee2e2;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #b91c1c;
+    border-bottom: 2px solid #7f1d1d;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, border-color 0.25s ease;
+}
+
+/* Hover Effect on Navigation Links */
+.nav-links a:hover,
+.nav-links a:focus {
+    background-color: #ffffff;
+    color: #991b1b;
+    border-color: #fecaca;
+    transform: translateY(-2px);
+}
+
+/* Welcome & About Boxes */
+.welcome-box,
+.about-box {
+    margin-top: 28px;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #fecaca;
+}
+
+.welcome-box {
+    background-color: #fee2e2;
+    border-left: 6px solid #991b1b;
+    text-align: center;
+}
+
+.about-box {
+    background-color: #ffffff;
+    border-left: 6px solid #dc2626;
+}
+
+.welcome-box h2,
+.about-box h2,
+.courses-section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #991b1b;
+    margin-bottom: 12px;
+    font-size: 1.7rem;
+}
+
+/* Courses Section */
+.courses-section {
+    margin: 34px 0 42px;
+}
+
+.courses-section h2 {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border: 2px solid #fecaca;
+    border-radius: 10px;
+    padding: 24px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(153, 27, 27, 0.14);
+    border-color: #dc2626;
+}
+
+.card-python {
+    border-top: 6px solid #991b1b;
+    background-color: #ffffff;
+}
+
+.card-electronics {
+    border-top: 6px solid #dc2626;
+    background-color: #fffafa;
+}
+
+.card-web {
+    border-top: 6px solid #b91c1c;
+    background-color: #fff5f5;
+}
+
+.course-code {
+    display: inline-block;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #991b1b;
+    background-color: #fee2e2;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.course-card h3 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 1.3rem;
+    color: #991b1b;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: #525252;
+    font-size: 0.96rem;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #991b1b;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 0;
+    border-top: 4px solid #fecaca;
+}
+
+.footer-note {
+    font-size: 0.9rem;
+    color: #fecaca;
+    margin-top: 4px;
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhay Kumar Mehta | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">Abhay<span>.dev</span></a>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">B.Tech CSE Core &bull; 1st Semester</p>
+                    <h1>Hi, I&rsquo;m <span>Abhay Kumar Mehta</span></h1>
+                    <p class="lead">
+                        A passionate and enthusiastic student interested in programming,
+                        technology, and Artificial Intelligence. I enjoy learning new skills,
+                        exploring innovative ideas, and developing projects.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <button type="button" id="hello-btn" class="btn btn-secondary">Say Hello</button>
+                    </div>
+                    <p id="greeting-msg" class="greeting-msg" aria-live="polite"></p>
+                </div>
+                <div class="hero-image-wrap">
+                    <img src="profile.jpg" alt="Portrait of Abhay Kumar Mehta" class="profile-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="card about-card">
+                    <p>
+                        My name is <strong>Abhay Kumar Mehta</strong>, currently pursuing my
+                        <strong>B.Tech in Computer Science &amp; Engineering (Core)</strong> at
+                        <strong>Rungta University</strong>. I am deeply curious about how software
+                        and Artificial Intelligence work, and I love turning ideas into practical
+                        projects.
+                    </p>
+                    <p>
+                        <strong>My Goal:</strong> To become a skilled software developer, improve
+                        my technical knowledge, and build innovative projects that solve
+                        real-world problems.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="card education-card">
+                    <div class="edu-header">
+                        <div>
+                            <h3>Rungta University</h3>
+                            <p class="edu-degree">Bachelor of Technology (B.Tech) &ndash; CSE Core</p>
+                        </div>
+                        <span class="badge">1st Semester</span>
+                    </div>
+                    <p class="edu-label">Current Courses:</p>
+                    <ul class="course-list">
+                        <li>Python Programming</li>
+                        <li>Digital Electronics</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Skills &amp; Interests</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Python Programming</h3>
+                        <p>Core syntax, logic building, functions, and problem solving.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>HTML5</h3>
+                        <p>Semantic webpage structure, forms, tables, and accessibility basics.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>CSS3</h3>
+                        <p>Responsive layouts, typography, cards, colors, and hover transitions.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>DOM manipulation, event handling, and interactive web features.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Digital Electronics</h3>
+                        <p>Number systems, Boolean logic, and foundational digital circuits.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Artificial Intelligence</h3>
+                        <p>Exploring AI concepts, emerging tech, and innovative project ideas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-grid">
+                    <article class="card project-card">
+                        <span class="project-tag">HTML</span>
+                        <h3>My Introduction Page</h3>
+                        <p>A semantic HTML introduction page featuring my bio, photo, education, hobbies, and social links.</p>
+                        <a href="../01-basic-html-introduction/index.html" class="project-link">Open Project &rarr;</a>
+                    </article>
+
+                    <article class="card project-card">
+                        <span class="project-tag">HTML</span>
+                        <h3>Student Registration Form</h3>
+                        <p>An HTML form with personal details, gender radio buttons, course dropdown, and a student table.</p>
+                        <a href="../02-advanced-html-registration-form/registration.html" class="project-link">Open Project &rarr;</a>
+                    </article>
+
+                    <article class="card project-card">
+                        <span class="project-tag">HTML &bull; CSS</span>
+                        <h3>Rungta University Webpage</h3>
+                        <p>A styled college webpage with a hover navigation bar, welcome banner, and 3 course cards.</p>
+                        <a href="../03-css-college-webpage/index.html" class="project-link">Open Project &rarr;</a>
+                    </article>
+
+                    <article class="card project-card">
+                        <span class="project-tag">HTML &bull; CSS &bull; JS</span>
+                        <h3>Simple Calculator</h3>
+                        <p>An interactive calculator supporting addition, subtraction, multiplication, division, and error checks.</p>
+                        <a href="../04-javascript-calculator/index.html" class="project-link">Open Project &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-grid">
+                    <div class="card contact-info">
+                        <h3>Let&rsquo;s Connect</h3>
+                        <p>Feel free to check out my work on GitHub or connect with me on LinkedIn.</p>
+                        <ul class="social-links">
+                            <li>
+                                <a href="https://github.com/abhay-kumar-mehta" target="_blank" rel="noopener noreferrer">
+                                    GitHub &ndash; github.com/abhay-kumar-mehta
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/abhay-kumar-mehta-418532436" target="_blank" rel="noopener noreferrer">
+                                    LinkedIn &ndash; Abhay Kumar Mehta
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form id="contact-form" class="card contact-form">
+                        <div class="form-field">
+                            <label for="visitor-name">Your Name</label>
+                            <input type="text" id="visitor-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="visitor-msg">Message</label>
+                            <textarea id="visitor-msg" rows="3" placeholder="Write a short message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year">2026</span> Abhay Kumar Mehta &bull; Rungta University (B.Tech CSE Core)</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

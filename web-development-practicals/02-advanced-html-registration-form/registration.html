@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form - Rungta University</title>
+</head>
+<body>
+    <h1>Rungta University</h1>
+    <h2>Student Registration Form</h2>
+    <p><em>Department of Computer Science &amp; Engineering (B.Tech CSE Core – 1st Semester)</em></p>
+
+    <hr>
+
+    <!-- Student Registration Form -->
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Personal &amp; Course Details</strong></legend>
+
+            <p>
+                <label for="full-name">Full Name:</label><br>
+                <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="+91 9876543210" pattern="[0-9+\-\s]{10,15}" required>
+            </p>
+
+            <p>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+
+            <p>
+                <span>Gender:</span><br>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </p>
+
+            <p>
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Choose a course --</option>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Digital Electronics">Digital Electronics</option>
+                    <option value="Web Development">Web Development</option>
+                </select>
+            </p>
+
+            <p>
+                <button type="submit">Submit Registration</button>
+                <button type="reset">Reset</button>
+            </p>
+        </fieldset>
+    </form>
+
+    <hr>
+
+    <!-- Table of Registered Students -->
+    <h2>Registered Students List</h2>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Abhay Kumar Mehta</td>
+                <td>RU25CSE001</td>
+                <td>Web Development</td>
+            </tr>
+            <tr>
+                <td>Rohan Sharma</td>
+                <td>RU25CSE002</td>
+                <td>Python Programming</td>
+            </tr>
+            <tr>
+                <td>Priya Verma</td>
+                <td>RU25CSE003</td>
+                <td>Digital Electronics</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
